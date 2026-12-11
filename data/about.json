@@ -1,0 +1,34 @@
+{
+ "region": "전남 목포시 석현동",
+ "nameEn": "Mokpo Catholic University",
+ "added": "2026-12-11",
+ "rank": 383,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "MSU",
+   "campus": "목포과학대학교",
+   "km": 2.3
+  },
+  {
+   "code": "MMU",
+   "campus": "국립목포해양대학교",
+   "km": 6.4
+  },
+  {
+   "code": "MNU",
+   "campus": "국립목포대학교 도림캠퍼스",
+   "km": 9.4
+  },
+  {
+   "code": "SEHAN",
+   "campus": "세한대학교 영암캠퍼스",
+   "km": 10.5
+  },
+  {
+   "code": "DAH",
+   "campus": "동아보건대학교",
+   "km": 17.3
+  }
+ ]
+}
